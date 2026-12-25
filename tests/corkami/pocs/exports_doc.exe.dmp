@@ -173,9 +173,9 @@ Ordinal      RVA         Name
 0          0xFFFFFFFF    szDosHeader
 1          0x00001000    EntryPoint
 2          0x00001050    Imports
+5          0x00000400    EOF
 3          0x00001110    None
 4          0x000010D0    None
-5          0x00000400    None
 
 ----------Imported symbols----------
 
